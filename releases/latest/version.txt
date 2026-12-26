@@ -1,4 +1,4 @@
-Version: 1.0.2.36
-Build Date: 2026-12-17 02:14:10 UTC
-Commit: 8b1f0e8b9c5cbfd1145f463b516ad92840f5b118
+Version: 1.0.2.37
+Build Date: 2026-12-26 15:56:42 UTC
+Commit: 1995333606aa1bbace7b890328b6bf9a93961b67
 Repository: shenxianmq/Dockter-Backend
